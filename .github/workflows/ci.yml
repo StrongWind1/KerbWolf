@@ -41,7 +41,7 @@ jobs:
           sudo apt-get install -y -qq libkrb5-dev
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2  # v10.3.3
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           enable-cache: true
           cache-dependency-glob: "**/pyproject.toml"
@@ -73,7 +73,7 @@ jobs:
           sudo apt-get install -y -qq libkrb5-dev
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2  # v10.3.3
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           enable-cache: true
           cache-dependency-glob: "**/pyproject.toml"
@@ -104,7 +104,7 @@ jobs:
           sudo apt-get install -y -qq libkrb5-dev
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2  # v10.3.3
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           enable-cache: true
           cache-dependency-glob: "**/pyproject.toml"
@@ -132,7 +132,7 @@ jobs:
           sudo apt-get install -y -qq libkrb5-dev
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2  # v10.3.3
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           enable-cache: true
           cache-dependency-glob: "**/pyproject.toml"
@@ -163,7 +163,7 @@ jobs:
       - name: Lint YAML in .github
         run: |
           set -euo pipefail
-          python3 -m pip install --user --quiet yamllint
+          python3 -m pip install --user --quiet yamllint==1.38.0
           python3 -m yamllint --strict -c .yamllint.yml .github
 
   actionlint:
