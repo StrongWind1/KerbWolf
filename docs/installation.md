@@ -2,7 +2,7 @@
 
 ## What you need
 
-- Python 3.11 or later (up to 3.14)
+- Python 3.11 or later (up to 3.15)
 - A network path to a Kerberos KDC (Domain Controller)
 - System Kerberos libraries (`libkrb5-dev` on Debian/Ubuntu, `krb5-devel` on RHEL)
 
